@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Offside Rule",
+    "text": "A player is in an offside position if any part of the head, body, or feet is nearer to the opponents’ goal line than both the ball and the second-last defender. A player is only penalized for offside if involved in active play when the ball is played by a teammate."
+  },
+  {
+    "title": "Foul Definition",
+    "text": "A foul is an unfair act committed by a player, penalized by a free kick or penalty kick depending on where it occurs. Examples: tripping, pushing, striking, holding, or handling the ball deliberately."
+  },
+  {
+    "title": "Yellow Card",
+    "text": "A yellow card is a caution shown to a player for unsporting behavior, dissent, persistent infringement, delaying restart, entering/leaving field improperly, or not respecting distance."
+  },
+  {
+    "title": "Red Card",
+    "text": "A red card is given for serious foul play, violent conduct, spitting, denying a goal-scoring opportunity, using offensive language, or receiving a second yellow card."
+  },
+  {
+    "title": "Corner Kick",
+    "text": "A corner kick is awarded when the defending team last touches the ball before it crosses the goal line without scoring. Taken from the nearest corner arc."
+  },
+  {
+    "title": "Free Kick Types",
+    "text": "Direct free kick allows a direct shot on goal; indirect free kick requires the ball to touch another player before scoring."
+  },
+  {
+    "title": "Penalty Kick",
+    "text": "A penalty is awarded for fouls committed inside the penalty area. It is a direct shot with only the goalkeeper defending."
+  },
+  {
+    "title": "Throw-In",
+    "text": "A throw-in is awarded when the ball crosses the touchline. Ball must be thrown using both hands from behind the head with both feet on the ground."
+  },
+  {
+    "title": "Goal Kick",
+    "text": "A goal kick is awarded when the attacking team last touches the ball before it crosses the goal line. Taken from inside the goal area."
+  },
+  {
+    "title": "VAR System",
+    "text": "VAR assists referees with decisions about goals, penalties, red cards, and mistaken identity."
+  },
+  {
+    "title": "Match Duration",
+    "text": "A football match has two halves of 45 minutes plus stoppage time. Extra time may apply in knockouts."
+  },
+  {
+    "title": "Substitutions",
+    "text": "Teams can make up to 5 substitutions. Substituted players cannot re-enter the match."
+  },
+  {
+    "title": "Formation 4-3-3",
+    "text": "The 4-3-3 formation uses 4 defenders, 3 midfielders, and 3 attackers. Known for width and attacking flexibility."
+  },
+  {
+    "title": "Formation 4-4-2",
+    "text": "The 4-4-2 formation has 4 defenders, 4 midfielders, and 2 strikers. Very balanced system."
+  },
+  {
+    "title": "Goalkeeper",
+    "text": "The goalkeeper prevents goals and is the only player allowed to use hands inside the penalty area."
+  },
+  {
+    "title": "Midfielder",
+    "text": "Midfielders connect defense and attack, controlling play and distributing passes."
+  },
+  {
+    "title": "Striker",
+    "text": "A striker's job is to score goals and finish attacking chances."
+  },
+  {
+    "title": "Offside Trap",
+    "text": "Defenders step forward together to put attackers in an offside position at the moment a pass is played."
+  },
+  {
+    "title": "Handball Rule",
+    "text": "A handball occurs when a player deliberately touches the ball with their hand or arm. Accidental handball usually is not penalized."
+  }
+]
